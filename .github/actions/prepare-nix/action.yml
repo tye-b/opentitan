@@ -25,6 +25,7 @@ runs:
     - name: Install Nix
       uses: DeterminateSystems/nix-installer-action@v16
       with:
+        source-tag: v3.24.5
         # `accept-flake-config` lets the flake's own nixConfig (the lowRISC
         # substituter + key, declared in flake.nix) apply without prompting.
         extra-conf: |
